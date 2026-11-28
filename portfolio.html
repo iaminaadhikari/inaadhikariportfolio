@@ -1086,6 +1086,11 @@ body{overflow-x:hidden;-webkit-text-size-adjust:100%}
 .mail-alt a,.mail-alt button{display:inline-flex;align-items:center;gap:8px;padding:10px 16px;border:1px solid var(--border2);border-radius:10px;background:transparent;color:var(--text);font:500 .85rem 'DM Sans',sans-serif;cursor:pointer;text-decoration:none}
 .mail-alt a:hover,.mail-alt button:hover{border-color:var(--accent);color:var(--accent)}
 @media (max-width:600px){.badges-grid{justify-content:center}.hero-win{font-size:.7rem}.mail-alt a,.mail-alt button{flex:1 1 100%;justify-content:center}}
+[data-theme="light"] .shield-title{color:#f4f4f8}
+[data-theme="light"] .shield-view{color:#555}
+[data-theme="light"] .skill-pill::after{color:#f4f4f8}
+[data-theme="light"] .skill-pill[data-label="GitHub"],[data-theme="light"] .skill-pill[data-label="GitHub"] img{filter:none!important}
+[data-theme="light"] .edu-achievement{color:#8a5a00;background:rgba(180,120,0,.12);border-color:rgba(150,100,0,.4)}
 </style>
 </head>
 <body>
@@ -1417,7 +1422,7 @@ body{overflow-x:hidden;-webkit-text-size-adjust:100%}
                         <i class="fab fa-git-alt" style="color:#f34f29;"></i>
                     </span>
                     <span class="skill-pill" data-label="GitHub">
-                        <i class="fab fa-github" style="color:#e8eaf0;"></i>
+                        <i class="fab fa-github" style="color:var(--text);"></i>
                     </span>
                     <span class="skill-pill" data-label="Trello">
                         <i class="fab fa-trello" style="color:#0079bf;"></i>
@@ -1669,7 +1674,7 @@ body{overflow-x:hidden;-webkit-text-size-adjust:100%}
                 <div class="mail-alt">
                     <a href="mailto:inaadhikari78@gmail.com"><i class="fas fa-envelope"></i> Open mail app</a>
                     <button type="button" id="copy-mail"><i class="fas fa-copy"></i> <span>Copy email</span></button>
-                    <a href="Ina_Adhikari_CV.pdf" download><i class="fas fa-file-arrow-down"></i> Download CV</a>
+                    <a href="Ina_Adhikari_CV.pdf" download="Ina_Adhikari_CV.pdf"><i class="fas fa-file-arrow-down"></i> Download CV</a>
                 </div>
             </div>
         </div>
@@ -1771,7 +1776,7 @@ body{overflow-x:hidden;-webkit-text-size-adjust:100%}
 
 <script>
 (function(){var r=document.documentElement,b=document.getElementById('theme-toggle');
-try{if(localStorage.getItem('theme')==='light')r.setAttribute('data-theme','light');}catch(e){}
+var t=null;try{t=localStorage.getItem('theme');}catch(e){}if(t?t==='light':(window.matchMedia&&matchMedia('(prefers-color-scheme: light)').matches))r.setAttribute('data-theme','light');
 b.addEventListener('click',function(){var l=r.getAttribute('data-theme')!=='light';l?r.setAttribute('data-theme','light'):r.removeAttribute('data-theme');try{localStorage.setItem('theme',l?'light':'dark');}catch(e){}});
 var c=document.getElementById('copy-mail');if(c)c.addEventListener('click',function(){var m='inaadhikari78@gmail.com',t=c.querySelector('span');
 function ok(){t.textContent='Copied!';setTimeout(function(){t.textContent='Copy email';},1800);}
