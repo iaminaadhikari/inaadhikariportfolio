@@ -3,7 +3,13 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Ina Adhikari: Portfolio</title>
+    <meta name="description" content="Ina Adhikari, BSc (Hons) Computing graduate (First Class Honours) and UI/UX designer and developer from Nepal. Figma, Flutter and React projects, certifications and Islington Hackathon 2026 winner.">
+    <meta name="theme-color" content="#0b0c10">
+    <meta property="og:type" content="website"><meta property="og:title" content="Ina Adhikari | UI/UX Designer &amp; Developer">
+    <meta property="og:description" content="Computing graduate bridging design and development. Islington Hackathon 2026 winner.">
+    <meta name="twitter:card" content="summary">
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Ina Adhikari","jobTitle":"UI/UX Designer and Developer","email":"inaadhikari78@gmail.com","alumniOf":"Islington College","sameAs":["https://github.com/iaminaadhikari","https://linkedin.com/in/ina-adhikari-555618311"]}</script>
+    <title>Ina Adhikari | UI/UX Designer &amp; Developer</title>
     <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:wght@300;400;500;600&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
     <style>
@@ -1054,11 +1060,38 @@
             .cert-badge-wrap { width: 128px; }
             .cert-shield { width: 128px; height: 148px; }
         }
-    </style>
+    .cert-logo-isl    { background: rgba(29,78,216,0.1);  border: 1px solid rgba(29,78,216,0.25);  color: #3b82f6; }
+        .cert-shield-isl {
+            background: linear-gradient(160deg, #1a1028 0%, #1a0a28 60%, #150828 100%);
+            border: 1px solid rgba(29,78,216,0.3);
+        }
+        .cert-shield-isl::before {
+            content: '';
+            position: absolute;
+            inset: 0;
+            clip-path: polygon(0% 0%, 100% 0%, 100% 72%, 50% 100%, 0% 72%);
+            background: linear-gradient(160deg, rgba(29,78,216,0.18) 0%, transparent 60%);
+            pointer-events: none;
+        }
+
+        .sla-isl    { background: rgba(29,78,216,0.12); border: 1.5px solid rgba(29,78,216,0.4); }
+        .sla-isl i    { color: #3b82f6; }
+        .spl-isl    { color: #3b82f6; background: rgba(29,78,216,0.07); border: 1px solid rgba(29,78,216,0.2); }
+        
+[data-theme="light"]{--bg:#f6f5f0;--surface:#fff;--surface2:#eeede7;--border:#dcdad0;--border2:#c9c6b8;--accent:#5b7a00;--accent2:#5b43e0;--accent3:#d64545;--accent4:#0b7fb8;--text:#1b1d22;--muted:#5b616e;--card-hover:#f0efe8}
+body{overflow-x:hidden;-webkit-text-size-adjust:100%}
+#theme-toggle{position:fixed;left:18px;bottom:18px;width:42px;height:42px;border-radius:50%;border:1px solid var(--border2);background:var(--surface);color:var(--text);cursor:pointer;z-index:95;font-size:1rem}
+.hero-win{display:inline-flex;align-items:center;gap:8px;margin:0 0 16px;padding:7px 14px;border:1px solid var(--accent);border-radius:999px;color:var(--accent);font:700 .78rem 'Space Mono',monospace}
+.mail-alt{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px}
+.mail-alt a,.mail-alt button{display:inline-flex;align-items:center;gap:8px;padding:10px 16px;border:1px solid var(--border2);border-radius:10px;background:transparent;color:var(--text);font:500 .85rem 'DM Sans',sans-serif;cursor:pointer;text-decoration:none}
+.mail-alt a:hover,.mail-alt button:hover{border-color:var(--accent);color:var(--accent)}
+@media (max-width:600px){.badges-grid{justify-content:center}.hero-win{font-size:.7rem}.mail-alt a,.mail-alt button{flex:1 1 100%;justify-content:center}}
+</style>
 </head>
 <body>
 
     <div id="scroll-progress"></div>
+    <button id="theme-toggle" type="button" title="Toggle light/dark" aria-label="Toggle theme">◐</button>
     <div id="cursor"></div>
     <div id="cursor-ring"></div>
 
@@ -1073,6 +1106,7 @@
             <li><a href="#projects">Projects</a></li>
             <li><a href="#skills">Skills</a></li>
             <li><a href="#education">Education</a></li>
+            <li><a href="#achievements">Awards</a></li>
             <li><a href="#certifications">Certs</a></li>
             <li><a href="#contact">Contact</a></li>
         </ul>
@@ -1087,8 +1121,9 @@
                 <i class="fas fa-circle" style="font-size:0.4rem; color:var(--accent);"></i>
                 Available for opportunities
             </div>
+            <div class="hero-win">🏆 Hackathon Winner</div>
             <h1>Ina<br><em>Adhikari</em></h1>
-            <p class="hero-sub">Computing undergraduate bridging design and development, from Figma wireframes to full-stack Flutter apps and React platforms.</p>
+            <p class="hero-sub">Computing graduate bridging design and development, from Figma wireframes to full-stack Flutter apps and React platforms.</p>
             <div class="hero-stats">
                 <div class="hero-stat">
                     <span class="hero-stat-num" data-target="5">0</span>
@@ -1107,7 +1142,7 @@
                 <a href="#projects" class="btn-primary">
                     <i class="fas fa-folder-open"></i> View Projects
                 </a>
-                <a href="mailto:inaadhikari78@gmail.com" class="btn-ghost">
+                <a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=inaadhikari78@gmail.com&amp;su=Hello%20Ina" target="_blank" rel="noopener" class="btn-ghost">
                     <i class="fas fa-envelope"></i> Get in touch
                 </a>
             </div>
@@ -1116,7 +1151,7 @@
         <div class="hero-social">
             <a href="https://github.com/iaminaadhikari" target="_blank" title="GitHub"><i class="fab fa-github"></i></a>
             <a href="https://linkedin.com/in/ina-adhikari-555618311" target="_blank" title="LinkedIn"><i class="fab fa-linkedin"></i></a>
-            <a href="mailto:inaadhikari78@gmail.com" title="Email"><i class="fas fa-envelope"></i></a>
+            <a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=inaadhikari78@gmail.com&amp;su=Hello%20Ina" target="_blank" rel="noopener" title="Email"><i class="fas fa-envelope"></i></a>
         </div>
     </div>
 
@@ -1128,7 +1163,7 @@
         <h2 class="section-title">A creative technologist<br>based in Nepal</h2>
         <div class="about-grid fade-in">
             <div class="about-text">
-                <p>I'm a <strong>BSc (Hons) Computing</strong> student at Islington College, affiliated with London Metropolitan University. I combine a strong foundation in UI/UX design with hands-on full-stack development skills.</p>
+                <p>I'm a <strong>BSc (Hons) Computing</strong> graduate (First Class Honours, 2026) from Islington College, affiliated with London Metropolitan University. I combine a strong foundation in UI/UX design with hands-on full-stack development skills.</p>
                 <p>As a former <strong>UI/UX Designer at Sriyog Consulting</strong>, I worked on real web and mobile products. This included conducting user research, building prototypes in Figma, and collaborating directly with developers to ship polished interfaces.</p>
                 <p>I enjoy the full journey from a rough wireframe all the way to a working, deployed product. Currently deepening my skills in <strong>Next.js</strong> and full-stack architecture.</p>
             </div>
@@ -1137,14 +1172,14 @@
                     <i class="fas fa-graduation-cap detail-icon"></i>
                     <div class="detail-content">
                         <strong>Education</strong>
-                        <span>BSc (Hons) Computing at Islington College</span>
+                        <span>BSc (Hons) Computing · First Class Honours · Islington College</span>
                     </div>
                 </div>
                 <div class="detail-item">
                     <i class="fas fa-location-dot detail-icon"></i>
                     <div class="detail-content">
                         <strong>Location</strong>
-                        <span>Madhyapur Thimi, Bhaktapur, Nepal</span>
+                        <span>Bhaktapur, Nepal</span>
                     </div>
                 </div>
                 <div class="detail-item">
@@ -1441,16 +1476,17 @@
             <div class="timeline-item">
                 <div class="timeline-dot"></div>
                 <div class="timeline-date">
-                    <i class="fas fa-calendar-alt"></i> 2023 – Present
+                    <i class="fas fa-calendar-alt"></i> 2023 – 2026
                 </div>
                 <div class="timeline-card">
-                    <div class="edu-degree">Bachelor (Hons) in Computing</div>
+                    <div class="edu-degree">BSc (Hons) Computing</div>
                     <div class="edu-institution">
                         <i class="fas fa-building-columns"></i>
                         Islington College, Kathmandu &nbsp;·&nbsp; London Metropolitan University, UK
                     </div>
                     <div class="edu-location"><i class="fas fa-location-dot"></i> &nbsp;Kamalpokhari, Kathmandu</div>
                     <div class="edu-courses">
+                        <span class="edu-achievement"><i class="fas fa-award"></i> First Class Honours</span>
                         <span class="course-tag">Artificial Intelligence</span>
                         <span class="course-tag">Advanced Programming</span>
                         <span class="course-tag">Software Engineering</span>
@@ -1480,6 +1516,35 @@
                 </div>
             </div>
 
+        </div>
+    </section>
+
+    <div class="full-divider"></div>
+
+    <section id="achievements">
+        <div class="section-label">Recognition</div>
+        <h2 class="section-title">Achievements</h2>
+        <div class="timeline fade-in">
+            <div class="timeline-item">
+                <div class="timeline-dot"></div>
+                <div class="timeline-date"><i class="fas fa-calendar-alt"></i> 2026</div>
+                <div class="timeline-card">
+                    <div class="edu-degree">🏆 1st Place · Islington Hackathon 2026</div>
+                    <div class="edu-institution"><i class="fas fa-building-columns"></i> 24-hour hackathon · Organised by Islington WebDev Community</div>
+                    <ul class="exp-bullets">
+                        <li>Built <strong>R&amp;D Live Hub</strong>, a website designed for Islington College's R&amp;D department.</li>
+                        <li>Role: database and frontend developer in the winning team.</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="timeline-item">
+                <div class="timeline-dot"></div>
+                <div class="timeline-date"><i class="fas fa-calendar-alt"></i> 2026</div>
+                <div class="timeline-card">
+                    <div class="edu-degree">🎓 First Class Honours</div>
+                    <div class="edu-institution"><i class="fas fa-building-columns"></i> BSc (Hons) Computing · Islington College · London Metropolitan University</div>
+                </div>
+            </div>
         </div>
     </section>
 
@@ -1538,45 +1603,30 @@
             </div>
         </div>
 
-        <!-- Udemy -->
+        <!-- Islington College -->
         <div class="cert-provider-block fade-in">
             <div class="cert-provider-header">
-                <div class="cert-provider-logo cert-logo-udemy"><i class="fas fa-graduation-cap"></i></div>
-                <div class="cert-provider-name">Udemy</div>
-                <div class="cert-provider-count">1 certification</div>
+                <div class="cert-provider-logo cert-logo-isl"><i class="fas fa-graduation-cap"></i></div>
+                <div class="cert-provider-name">Islington College</div>
+                <div class="cert-provider-count">2 certifications</div>
             </div>
             <div class="badges-grid">
-
-                <a href="https://www.udemy.com/certificate/" target="_blank" class="cert-badge-wrap">
-                    <div class="cert-shield cert-shield-udemy">
-                        <div class="shield-logo-area sla-udemy"><i class="fas fa-graduation-cap"></i></div>
-                        <div class="shield-title">Flutter &amp; Dart Cross-Platform Mobile Apps</div>
+                <a href="https://certificate.islingtoncollege.edu.np/certificate/share/ICKCP4A230185T4GDV" target="_blank" rel="noopener" class="cert-badge-wrap">
+                    <div class="cert-shield cert-shield-isl">
+                        <div class="shield-logo-area sla-isl"><i class="fas fa-mobile-screen"></i></div>
+                        <div class="shield-title">Cross-platform Mobile Apps with Flutter and Dart</div>
                     </div>
-                    <span class="shield-provider-label spl-udemy">Udemy</span>
+                    <span class="shield-provider-label spl-isl">Islington College · 2025</span>
                     <span class="shield-view"><i class="fas fa-external-link-alt"></i> View</span>
                 </a>
-
-            </div>
-        </div>
-
-        <!-- Coursera -->
-        <div class="cert-provider-block fade-in">
-            <div class="cert-provider-header">
-                <div class="cert-provider-logo cert-logo-coursera"><i class="fas fa-book-open"></i></div>
-                <div class="cert-provider-name">Coursera</div>
-                <div class="cert-provider-count">1 certification</div>
-            </div>
-            <div class="badges-grid">
-
-                <a href="https://www.coursera.org/search?query=data+structures+algorithms" target="_blank" class="cert-badge-wrap">
-                    <div class="cert-shield cert-shield-coursera">
-                        <div class="shield-logo-area sla-coursera"><i class="fas fa-sitemap"></i></div>
+                <a href="https://certificate.islingtoncollege.edu.np/certificate/share/ICKCP4A230185T4GDV" target="_blank" rel="noopener" class="cert-badge-wrap">
+                    <div class="cert-shield cert-shield-isl">
+                        <div class="shield-logo-area sla-isl"><i class="fas fa-sitemap"></i></div>
                         <div class="shield-title">Data Structures and Algorithms</div>
                     </div>
-                    <span class="shield-provider-label spl-coursera">Coursera</span>
+                    <span class="shield-provider-label spl-isl">Islington College · 2025</span>
                     <span class="shield-view"><i class="fas fa-external-link-alt"></i> View</span>
                 </a>
-
             </div>
         </div>
 
@@ -1592,7 +1642,7 @@
             <div class="contact-text fade-in">
                 <p>I'm open to entry-level roles, internships, freelance collaborations, and interesting projects. If you have something in mind, feel free to reach out.</p>
                 <div class="contact-methods">
-                    <a href="mailto:inaadhikari78@gmail.com" class="contact-link">
+                    <a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=inaadhikari78@gmail.com&amp;su=Hello%20Ina" target="_blank" rel="noopener" class="contact-link">
                         <i class="fas fa-envelope"></i>
                         inaadhikari78@gmail.com
                     </a>
@@ -1612,17 +1662,22 @@
                     Available now
                 </div>
                 <div class="availability-title">Open to new<br>opportunities</div>
-                <div class="availability-desc">Entry-level roles, internships, freelance work, and student collaborations. I am ready to bring both design thinking and technical skills to your team.</div>
-                <a href="mailto:inaadhikari78@gmail.com" class="btn-primary">
+                <div class="availability-desc">Graduate roles, internships, freelance work, and collaborations. I am ready to bring both design thinking and technical skills to your team.</div>
+                <a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=inaadhikari78@gmail.com&amp;su=Hello%20Ina" target="_blank" rel="noopener" class="btn-primary">
                     Say Hello <i class="fas fa-arrow-right"></i>
                 </a>
+                <div class="mail-alt">
+                    <a href="mailto:inaadhikari78@gmail.com"><i class="fas fa-envelope"></i> Open mail app</a>
+                    <button type="button" id="copy-mail"><i class="fas fa-copy"></i> <span>Copy email</span></button>
+                    <a href="Ina_Adhikari_CV.pdf" download><i class="fas fa-file-arrow-down"></i> Download CV</a>
+                </div>
             </div>
         </div>
     </section>
 
     <footer>
         <div class="footer-name">© 2026 Ina Adhikari</div>
-        <div class="footer-note">Bhaktapur, Nepal &nbsp;·&nbsp; Computing Undergraduate</div>
+        <div class="footer-note">Bhaktapur, Nepal &nbsp;·&nbsp; Computing Graduate</div>
     </footer>
 
     <a href="#" id="back-top" title="Back to top">
@@ -1714,5 +1769,14 @@
         });
     </script>
 
+<script>
+(function(){var r=document.documentElement,b=document.getElementById('theme-toggle');
+try{if(localStorage.getItem('theme')==='light')r.setAttribute('data-theme','light');}catch(e){}
+b.addEventListener('click',function(){var l=r.getAttribute('data-theme')!=='light';l?r.setAttribute('data-theme','light'):r.removeAttribute('data-theme');try{localStorage.setItem('theme',l?'light':'dark');}catch(e){}});
+var c=document.getElementById('copy-mail');if(c)c.addEventListener('click',function(){var m='inaadhikari78@gmail.com',t=c.querySelector('span');
+function ok(){t.textContent='Copied!';setTimeout(function(){t.textContent='Copy email';},1800);}
+if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(m).then(ok,fb);}else fb();
+function fb(){var i=document.createElement('input');i.value=m;document.body.appendChild(i);i.select();try{document.execCommand('copy');}catch(e){}i.remove();ok();}});})();
+</script>
 </body>
 </html>
