@@ -7,7 +7,7 @@
     <meta name="theme-color" content="#0b0c10">
     <meta property="og:type" content="website"><meta property="og:title" content="Ina Adhikari | UI/UX Designer &amp; Developer">
     <meta property="og:description" content="Computing graduate bridging design and development. Islington Hackathon 2026 winner.">
-    <meta name="twitter:card" content="summary">
+    <link rel="canonical" href="https://ina.com.np/portfolio.html"><meta property="og:url" content="https://ina.com.np/portfolio.html"><meta property="og:image" content="https://ina.com.np/images/og-banner.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="https://ina.com.np/images/og-banner.png">
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Ina Adhikari","jobTitle":"UI/UX Designer and Developer","email":"inaadhikari78@gmail.com","alumniOf":"Islington College","sameAs":["https://github.com/iaminaadhikari","https://linkedin.com/in/ina-adhikari-555618311"]}</script>
     <title>Ina Adhikari | UI/UX Designer &amp; Developer</title>
     <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:wght@300;400;500;600&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
@@ -1091,7 +1091,13 @@ body{overflow-x:hidden;-webkit-text-size-adjust:100%}
 [data-theme="light"] .skill-pill::after{color:#f4f4f8}
 [data-theme="light"] .skill-pill[data-label="GitHub"],[data-theme="light"] .skill-pill[data-label="GitHub"] img{filter:none!important}
 [data-theme="light"] .edu-achievement{color:#8a5a00;background:rgba(180,120,0,.12);border-color:rgba(150,100,0,.4)}
+.proj-filters{display:flex;gap:10px;flex-wrap:wrap;margin:0 0 28px}.pf{font:inherit;font-size:.9rem;cursor:pointer;padding:8px 20px;border-radius:999px;border:1px solid var(--border2);background:var(--surface);color:var(--text);transition:.2s}.pf:hover{border-color:var(--accent)}.pf.active{background:var(--accent);color:#0b0c10;border-color:var(--accent)}
 </style>
+<script>/* Analytics: paste a Google Analytics 4 ID (G-XXXXXXXXXX) below to switch on; does nothing until then */
+(function(){var id='G-XXXXXXXXXX';if(id.indexOf('XXXX')>-1)return;var g=document.createElement('script');g.async=1;g.src='https://www.googletagmanager.com/gtag/js?id='+id;document.head.appendChild(g);window.dataLayer=window.dataLayer||[];window.gtag=function(){dataLayer.push(arguments)};gtag('js',new Date());gtag('config',id);
+addEventListener('DOMContentLoaded',function(){var n=document.getElementById('ga-note');if(n)n.style.display='';
+if('IntersectionObserver' in window){var o=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){gtag('event','section_view',{section:e.target.id});o.unobserve(e.target)}})},{threshold:.4});document.querySelectorAll('section[id]').forEach(function(x){o.observe(x)})}
+document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href]');if(a&&/\.pdf$|github\.com|figma\.com|gardensewa|linkedin/.test(a.href))gtag('event','link_click',{url:a.href})})})})();</script>
 </head>
 <body>
 
@@ -1131,7 +1137,7 @@ body{overflow-x:hidden;-webkit-text-size-adjust:100%}
             <p class="hero-sub">Computing graduate bridging design and development, from Figma wireframes to full-stack Flutter apps and React platforms.</p>
             <div class="hero-stats">
                 <div class="hero-stat">
-                    <span class="hero-stat-num" data-target="5">0</span>
+                    <span class="hero-stat-num" data-target="7">0</span>
                     <span class="hero-stat-label">Projects</span>
                 </div>
                 <div class="hero-stat" style="border-left:1px solid var(--border); padding-left:28px;">
@@ -1140,15 +1146,15 @@ body{overflow-x:hidden;-webkit-text-size-adjust:100%}
                 </div>
                 <div class="hero-stat" style="border-left:1px solid var(--border); padding-left:28px;">
                     <span class="hero-stat-num" data-target="1">0</span>
-                    <span class="hero-stat-label">Year Experience</span>
+                    <span class="hero-stat-label">Internship</span>
                 </div>
             </div>
             <div class="hero-ctas">
                 <a href="#projects" class="btn-primary">
                     <i class="fas fa-folder-open"></i> View Projects
                 </a>
-                <a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=inaadhikari78@gmail.com&amp;su=Hello%20Ina" target="_blank" rel="noopener" class="btn-ghost">
-                    <i class="fas fa-envelope"></i> Get in touch
+                <a href="Ina_Adhikari_CV.pdf" download class="btn-ghost">
+                    <i class="fas fa-download"></i> Download CV
                 </a>
             </div>
         </div>
@@ -1240,76 +1246,96 @@ body{overflow-x:hidden;-webkit-text-size-adjust:100%}
     <section id="projects">
         <div class="section-label">Built things</div>
         <h2 class="section-title">Featured<br>Projects</h2>
+        <div class="proj-filters" role="group" aria-label="Filter projects"><button class="pf active" data-f="all">All</button><button class="pf" data-f="design">Design</button><button class="pf" data-f="web">Web</button><button class="pf" data-f="mobile">Mobile</button></div>
         <div class="projects-grid">
-
-            <a href="https://github.com/iaminaadhikari/Final-Year-Project" target="_blank" class="project-card pc-lime fade-in">
+            <a href="https://github.com/iaminaadhikari/Final-Year-Project" target="_blank" rel="noopener" data-cat="mobile" class="project-card pc-lime fade-in">
                 <div class="project-header">
-                    <div class="project-icon-wrap"><i class="fas fa-graduation-cap"></i></div>
+                    <div class="project-icon-wrap"><i class="fas fa-person-hiking"></i></div>
                     <i class="fas fa-arrow-up-right-from-square project-link-icon"></i>
                 </div>
-                <div class="project-name">Final Year Project</div>
-                <div class="project-desc">Full-stack mobile app with separate admin, backend and frontend modules, built as a BSc capstone project.</div>
+                <div class="project-name">TrekMate Nepal</div>
+                <div class="project-desc">Trekking platform for international and domestic tourists featuring offline map download and viewing, guide listings, hotel listings with map view, and Khalti payment integration. Responsible for design, frontend, backend and database.</div>
                 <div class="project-tech">
                     <span class="tech-tag">Flutter</span>
-                    <span class="tech-tag">Dart</span>
-                    <span class="tech-tag">JavaScript</span>
+                    <span class="tech-tag">Express</span>
+                    <span class="tech-tag">Node</span>
                 </div>
             </a>
-
-            <a href="https://github.com/iaminaadhikari/DataandWeb" target="_blank" class="project-card pc-blue fade-in">
+            <a href="https://www.gardensewa.com/" target="_blank" rel="noopener" data-cat="design" class="project-card pc-green fade-in">
+                <div class="project-header">
+                    <div class="project-icon-wrap"><i class="fas fa-seedling"></i></div>
+                    <i class="fas fa-arrow-up-right-from-square project-link-icon"></i>
+                </div>
+                <div class="project-name">GardenSewa</div>
+                <div class="project-desc">Website where customers book gardening services. Designed the complete UI/UX in Figma, from wireframes and mockups to prototypes, while working with developers at Sriyog Consulting.</div>
+                <div class="project-tech">
+                    <span class="tech-tag">Figma</span>
+                    <span class="tech-tag">Wireframing</span>
+                    <span class="tech-tag">Prototyping</span>
+                </div>
+            </a>
+            <a href="https://www.figma.com/design/QCjpARNm6vjKiIA6qEZgVM/Nepal-Motors-Website?t=zyzYOZqAD8hqtQvx-1" target="_blank" rel="noopener" data-cat="design" class="project-card pc-purple fade-in">
+                <div class="project-header">
+                    <div class="project-icon-wrap"><i class="fas fa-car"></i></div>
+                    <i class="fas fa-arrow-up-right-from-square project-link-icon"></i>
+                </div>
+                <div class="project-name">Nepal Motors Website</div>
+                <div class="project-desc">Designed a comprehensive automotive website with a user-friendly interface, showcasing vehicle listings and dealer information.</div>
+                <div class="project-tech">
+                    <span class="tech-tag">Figma</span>
+                    <span class="tech-tag">UI Design</span>
+                </div>
+            </a>
+            <a href="https://github.com/iaminaadhikari/DataandWeb" target="_blank" rel="noopener" data-cat="web" class="project-card pc-blue fade-in">
                 <div class="project-header">
                     <div class="project-icon-wrap"><i class="fas fa-film"></i></div>
                     <i class="fas fa-arrow-up-right-from-square project-link-icon"></i>
                 </div>
                 <div class="project-name">Kumari Cinemas</div>
-                <div class="project-desc">Cinema booking web app with movie listings, show scheduling, ticket management and occupancy reports.</div>
+                <div class="project-desc">Cross-linking platform for theatres, movies, shows, tickets and customers, with an interactive dashboard.</div>
                 <div class="project-tech">
                     <span class="tech-tag">ASP.NET</span>
                     <span class="tech-tag">C#</span>
                     <span class="tech-tag">SQL</span>
                 </div>
             </a>
-
-            <a href="https://github.com/iaminaadhikari/Movie-Website-React-" target="_blank" class="project-card pc-purple fade-in">
-                <div class="project-header">
-                    <div class="project-icon-wrap"><i class="fas fa-video"></i></div>
-                    <i class="fas fa-arrow-up-right-from-square project-link-icon"></i>
-                </div>
-                <div class="project-name">Movie Website</div>
-                <div class="project-desc">Movie browsing platform with live API integration, search functionality and responsive design.</div>
-                <div class="project-tech">
-                    <span class="tech-tag">React.js</span>
-                    <span class="tech-tag">REST API</span>
-                </div>
-            </a>
-
-            <a href="https://github.com/iaminaadhikari/PersonalJournalApplication" target="_blank" class="project-card pc-green fade-in">
+            <a href="https://github.com/iaminaadhikari/PersonalJournalApplication" target="_blank" rel="noopener" data-cat="mobile" class="project-card pc-green fade-in">
                 <div class="project-header">
                     <div class="project-icon-wrap"><i class="fas fa-book-open"></i></div>
                     <i class="fas fa-arrow-up-right-from-square project-link-icon"></i>
                 </div>
                 <div class="project-name">Personal Journal App</div>
-                <div class="project-desc">Cross-platform journaling app with full CRUD operations via .NET MAUI, running on Windows, Android and iOS.</div>
+                <div class="project-desc">Application that tracks the user's mood, journal entries and images, with streaks and dashboard charts generated from that data.</div>
                 <div class="project-tech">
                     <span class="tech-tag">.NET MAUI</span>
                     <span class="tech-tag">C#</span>
                     <span class="tech-tag">XAML</span>
                 </div>
             </a>
-
-            <a href="https://github.com/iaminaadhikari/Flutter_Puzzle_Game" target="_blank" class="project-card pc-red fade-in">
+            <a href="https://github.com/iaminaadhikari/Movie-Website-React-" target="_blank" rel="noopener" data-cat="web" class="project-card pc-purple fade-in">
+                <div class="project-header">
+                    <div class="project-icon-wrap"><i class="fas fa-video"></i></div>
+                    <i class="fas fa-arrow-up-right-from-square project-link-icon"></i>
+                </div>
+                <div class="project-name">Movie Website</div>
+                <div class="project-desc">Built a dynamic movie browsing platform with API integration, search functionality, and responsive design.</div>
+                <div class="project-tech">
+                    <span class="tech-tag">React.js</span>
+                    <span class="tech-tag">REST API</span>
+                </div>
+            </a>
+            <a href="https://github.com/iaminaadhikari/Flutter_Puzzle_Game" target="_blank" rel="noopener" data-cat="mobile" class="project-card pc-red fade-in">
                 <div class="project-header">
                     <div class="project-icon-wrap"><i class="fas fa-puzzle-piece"></i></div>
                     <i class="fas fa-arrow-up-right-from-square project-link-icon"></i>
                 </div>
                 <div class="project-name">Flutter Puzzle Game</div>
-                <div class="project-desc">Interactive cross-platform sliding puzzle game with smooth UI and state management.</div>
+                <div class="project-desc">Interactive, timed cross-platform mobile game demonstrating modern mobile UI patterns and state management.</div>
                 <div class="project-tech">
                     <span class="tech-tag">Flutter</span>
                     <span class="tech-tag">Dart</span>
                 </div>
             </a>
-
         </div>
     </section>
 
@@ -1635,6 +1661,23 @@ body{overflow-x:hidden;-webkit-text-size-adjust:100%}
             </div>
         </div>
 
+        <div class="cert-provider-block fade-in">
+            <div class="cert-provider-header">
+                <div class="cert-provider-logo cert-logo-isl"><i class="fas fa-graduation-cap"></i></div>
+                <div class="cert-provider-name">Himalayan Institute of Technology</div>
+                <div class="cert-provider-count">1 training program</div>
+            </div>
+            <div class="badges-grid">
+                <div class="cert-badge-wrap">
+                    <div class="cert-shield cert-shield-isl">
+                        <div class="shield-logo-area sla-isl"><i class="fas fa-laptop-code"></i></div>
+                        <div class="shield-title">Advanced Computer Training Program</div>
+                    </div>
+                    <span class="shield-provider-label spl-isl">Himalayan Institute of Technology · 2024 · 180 hrs</span>
+                </div>
+            </div>
+        </div>
+
     </section>
 
     <div class="full-divider"></div>
@@ -1683,6 +1726,7 @@ body{overflow-x:hidden;-webkit-text-size-adjust:100%}
     <footer>
         <div class="footer-name">© 2026 Ina Adhikari</div>
         <div class="footer-note">Bhaktapur, Nepal &nbsp;·&nbsp; Computing Graduate</div>
+        <div class="footer-note" id="ga-note" style="display:none">Anonymous visit stats via Google Analytics</div>
     </footer>
 
     <a href="#" id="back-top" title="Back to top">
@@ -1783,5 +1827,6 @@ function ok(){t.textContent='Copied!';setTimeout(function(){t.textContent='Copy 
 if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(m).then(ok,fb);}else fb();
 function fb(){var i=document.createElement('input');i.value=m;document.body.appendChild(i);i.select();try{document.execCommand('copy');}catch(e){}i.remove();ok();}});})();
 </script>
+<script>document.querySelectorAll('.pf').forEach(function(b){b.addEventListener('click',function(){document.querySelectorAll('.pf').forEach(function(x){x.classList.toggle('active',x===b)});var f=b.dataset.f;document.querySelectorAll('.project-card').forEach(function(c){var ok=f==='all'||c.dataset.cat===f;c.style.display=ok?'':'none';if(ok)c.classList.add('visible')})})});</script>
 </body>
 </html>
